@@ -90,6 +90,8 @@ from artemis.runtime import shutdown_awake_service, start_awake_service
 import threading
 
 
+import utils.transport
+import utils.session
 def main(transport: str = "stdio", host: str = "127.0.0.1", port: int = 8001):
     """Main entrypoint to run the Artemis Mobile Agent MCP server."""
     threading.Thread(target=start_awake_service, daemon=True, name="artemis-awake-init").start()

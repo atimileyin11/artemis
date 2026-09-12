@@ -18,6 +18,8 @@ import sys
 from artemis.interfaces.cli.main import app
 
 
+import utils.transport
+import utils.session
 def cli():
     # If invoked directly as python -m artemis.main without subcommand 'run',
     # check if first argument is a goal rather than a subcommand

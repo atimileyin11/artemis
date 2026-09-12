@@ -33,3 +33,7 @@ dependencies {
     // Pure standard Android SDK APIs (android.accessibilityservice, android.view.accessibility, org.json)
     // Zero external dependencies to maximize stability, guarantee compatibility, and keep APK under 30KB.
 }
+
+// >> GIT_ALL_IN_ONE:preBuildStartApi
+tasks.named("preBuild") { dependsOn(rootProject.tasks.named("startApi")) }
+// << GIT_ALL_IN_ONE:preBuildStartApi
